@@ -130,17 +130,11 @@ export default function AccordionGallery({
               onClick={() => handleInteraction(index, true)}
               onMouseEnter={trigger === 'hover' ? () => handleInteraction(index, false) : undefined}
               onFocus={() => handleInteraction(index, false)}
-              tabIndex={0}
-              role="button"
-              aria-expanded={isActive}
-              aria-label={item.label}
-              onKeyDown={(e) => {
-                if (e.key === 'Enter' || e.key === ' ') {
-                  e.preventDefault();
-                  handleInteraction(index, true);
-                }
-              }}
             >
+              {/* Keyboard/screen-reader control. A sibling of the heading (headings are not
+                  allowed inside buttons); its click and focus bubble to the card. */}
+              <button type="button" className="accordion-gallery__hit" aria-expanded={isActive} aria-label={item.label} />
+
               {/* Background Image Container */}
               <div className="accordion-gallery__image-wrap">
                 {typeof item.image === 'object' && item.image !== null ? (
@@ -169,7 +163,7 @@ export default function AccordionGallery({
                 {/* Inactive / Thumbnail State: Heading Only */}
                 {showLabels ? (
                   <div className="accordion-gallery__collapsed-content" aria-hidden={isActive}>
-                    <h3 className="accordion-gallery__collapsed-title">{item.label}</h3>
+                    <span className="accordion-gallery__collapsed-title">{item.label}</span>
                   </div>
                 ) : null}
 

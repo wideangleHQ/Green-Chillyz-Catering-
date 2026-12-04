@@ -23,6 +23,8 @@ const anton = localFont({
 });
 
 export const metadata: Metadata = {
+  // Google Search Console ownership token (<meta name="google-site-verification">).
+  verification: { google: 'vfgLKw-ccb5eqUvY5Tyd_foGGex6g0thCmt_emGbqZ0' },
   title: {
     default: `${SITE.name} — Catering in ${SITE.primaryCity}`,
     template: `%s | ${SITE.name}`,
@@ -57,6 +59,17 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<'/'>) {
   return (
     <html lang="en" className={`${manrope.variable} ${anton.variable}`}>
+      <head>
+        {/* Google Tag Manager, as supplied by the client. The root layout renders once,
+            so client-side navigation does not re-run these. */}
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TZQSD4VP" />
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "window.dataLayer = window.dataLayer || []; function gtag() {dataLayer.push(arguments);} gtag('js', new Date());",
+          }}
+        />
+      </head>
       <body>
         <a
           href="#main-content"

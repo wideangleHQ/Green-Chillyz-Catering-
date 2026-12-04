@@ -8,7 +8,7 @@ import { ROUTES, PRIMARY_NAV } from '@/config/routes';
 import { SITE } from '@/config/site';
 import { WHATSAPP_TEL_HREF, buildWhatsAppUrl, WHATSAPP_GENERIC_MESSAGE } from '@/config/whatsapp';
 
-import cateringLogo from '@/assets/Logos/Catering Logo.png';
+import cateringLogo from '@/assets/Logos/Catering Logo.webp';
 
 export default function Header() {
   const pathname = usePathname();

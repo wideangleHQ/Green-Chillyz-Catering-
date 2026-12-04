@@ -1,0 +1,10 @@
+# server/ is deployed on its own (Railway root directory = server), so it is its own
+# pnpm workspace. '.' is the only package; an empty or missing list fails the install.
+packages:
+  - '.'
+
+allowBuilds:
+  '@prisma/client': true
+  '@prisma/engines': true
+  prisma: true
+  unrs-resolver: true

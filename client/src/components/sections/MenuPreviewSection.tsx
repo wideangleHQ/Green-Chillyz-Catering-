@@ -5,14 +5,14 @@ import Image, { type StaticImageData } from 'next/image';
 import Link from 'next/link';
 import { ROUTES } from '@/config/routes';
 
-import chineseImg from '@/assets/Food categories/Indo-Chinese Feast on a Rustic Table.png';
-import bengaliImg from '@/assets/Food categories/Rustic Bengali Thali Feast.png';
-import northIndianImg from '@/assets/Food categories/Rustic Indian Thali Feast.png';
-import italianImg from '@/assets/Food categories/Rustic Italian Feast on a Wooden Table.png';
-import southIndianImg from '@/assets/Food categories/Rustic South Indian Banana Leaf Feast.png';
-import odiaImg from '@/assets/Food categories/Rustic South Indian Thali Feast.png';
-import mughlaiImg from '@/assets/Food categories/Sumptuous Mughlai Feast on Copperware.png';
-import continentalImg from '@/assets/Why Choose Us/Customized Menu.png';
+import chineseImg from '@/assets/Food categories/Indo-Chinese Feast on a Rustic Table.webp';
+import bengaliImg from '@/assets/Food categories/Rustic Bengali Thali Feast.webp';
+import northIndianImg from '@/assets/Food categories/Rustic Indian Thali Feast.webp';
+import italianImg from '@/assets/Food categories/Rustic Italian Feast on a Wooden Table.webp';
+import southIndianImg from '@/assets/Food categories/Rustic South Indian Banana Leaf Feast.webp';
+import odiaImg from '@/assets/Food categories/Rustic South Indian Thali Feast.webp';
+import mughlaiImg from '@/assets/Food categories/Sumptuous Mughlai Feast on Copperware.webp';
+import continentalImg from '@/assets/Why Choose Us/Customized Menu.webp';
 
 export interface CuisineItem {
   id: string;
@@ -154,18 +154,9 @@ export default function MenuPreviewSection() {
             return (
               <div
                 key={cuisine.id}
-                role="button"
-                tabIndex={0}
-                aria-label={`${cuisine.name} cuisine`}
                 onClick={() => setFeaturedCuisine(cuisine)}
                 onMouseEnter={() => setFeaturedCuisine(cuisine)}
-                onKeyDown={(e) => {
-                  if (e.key === 'Enter' || e.key === ' ') {
-                    e.preventDefault();
-                    setFeaturedCuisine(cuisine);
-                  }
-                }}
-                className={`group relative overflow-hidden rounded-xl sm:rounded-2xl cursor-pointer transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-yellow ${
+                className={`group relative overflow-hidden rounded-xl sm:rounded-2xl cursor-pointer transition-all duration-300 has-[button:focus-visible]:ring-2 has-[button:focus-visible]:ring-brand-yellow ${
                   cuisine.layoutClass
                 } ${cuisine.heightClass} ${
                   isFeatured
@@ -173,6 +164,14 @@ export default function MenuPreviewSection() {
                     : 'border border-soft-border/70 hover:border-brand-yellow/80'
                 }`}
               >
+                {/* Keyboard/screen-reader control; sits above the card content, click bubbles to it. */}
+                <button
+                  type="button"
+                  className="absolute inset-0 z-20 cursor-pointer focus-visible:outline-none"
+                  aria-label={`${cuisine.name} cuisine`}
+                  aria-pressed={isFeatured}
+                />
+
                 {/* Background Food Photography */}
                 <Image
                   src={cuisine.image}
