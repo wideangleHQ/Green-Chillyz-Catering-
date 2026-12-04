@@ -46,6 +46,18 @@
   border-color: var(--ag-accent, #f2c900);
 }
 
+.accordion-gallery__hit {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  cursor: pointer;
+  border-radius: inherit;
+}
+
+.accordion-gallery__hit:focus-visible {
+  outline-offset: -3px;
+}
+
 .accordion-gallery__image-wrap {
   position: absolute;
   inset: 0;

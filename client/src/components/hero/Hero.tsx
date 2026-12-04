@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { ROUTES } from '@/config/routes';
 import { SITE } from '@/config/site';
 import { buildWhatsAppUrl, WHATSAPP_QUOTE_MESSAGE } from '@/config/whatsapp';
-import heroBg from '@/assets/Hero Section Bg.png';
+import heroBg from '@/assets/Hero Section Bg.webp';
 
 export default function Hero() {
   return (
@@ -16,7 +16,8 @@ export default function Hero() {
           src={heroBg}
           alt="Green Chillyz Catering setup in Bhubaneswar"
           fill
-          priority
+          preload
+          fetchPriority="high"
           sizes="100vw"
           className="object-cover object-[75%_center] sm:object-center"
         />

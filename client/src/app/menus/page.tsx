@@ -13,14 +13,14 @@ import {
 } from '@/content/cuisines';
 import { LIVE_STATION_NOTICE } from '@/content/facilities';
 
-import chineseImg from '@/assets/Food categories/Indo-Chinese Feast on a Rustic Table.png';
-import bengaliImg from '@/assets/Food categories/Rustic Bengali Thali Feast.png';
-import northIndianImg from '@/assets/Food categories/Rustic Indian Thali Feast.png';
-import italianImg from '@/assets/Food categories/Rustic Italian Feast on a Wooden Table.png';
-import southIndianImg from '@/assets/Food categories/Rustic South Indian Banana Leaf Feast.png';
-import odiaImg from '@/assets/Food categories/Rustic South Indian Thali Feast.png';
-import mughlaiImg from '@/assets/Food categories/Sumptuous Mughlai Feast on Copperware.png';
-import continentalImg from '@/assets/Why Choose Us/Customized Menu.png';
+import chineseImg from '@/assets/Food categories/Indo-Chinese Feast on a Rustic Table.webp';
+import bengaliImg from '@/assets/Food categories/Rustic Bengali Thali Feast.webp';
+import northIndianImg from '@/assets/Food categories/Rustic Indian Thali Feast.webp';
+import italianImg from '@/assets/Food categories/Rustic Italian Feast on a Wooden Table.webp';
+import southIndianImg from '@/assets/Food categories/Rustic South Indian Banana Leaf Feast.webp';
+import odiaImg from '@/assets/Food categories/Rustic South Indian Thali Feast.webp';
+import mughlaiImg from '@/assets/Food categories/Sumptuous Mughlai Feast on Copperware.webp';
+import continentalImg from '@/assets/Why Choose Us/Customized Menu.webp';
 
 export const metadata: Metadata = {
   title: 'Menus & Cuisines',

@@ -24,6 +24,7 @@ const nextConfig: NextConfig = {
 
   // Allow images from Supabase Storage once the bucket URL is confirmed
   images: {
+    formats: ['image/avif', 'image/webp'],
     remotePatterns: [
       // Add Supabase storage bucket URL here when confirmed:
       // { protocol: 'https', hostname: '[project].supabase.co' },

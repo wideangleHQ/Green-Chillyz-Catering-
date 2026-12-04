@@ -4,7 +4,7 @@ import { ROUTES } from '@/config/routes';
 import { SITE } from '@/config/site';
 import { WHATSAPP_TEL_HREF, buildWhatsAppUrl, WHATSAPP_GENERIC_MESSAGE } from '@/config/whatsapp';
 import { SERVICES } from '@/content/services';
-import cateringLogo from '@/assets/Logos/Catering Logo.png';
+import cateringLogo from '@/assets/Logos/Catering Logo.webp';
 
 const footerNav = {
   // Anchors into the single services page — /services/[slug] detail pages were

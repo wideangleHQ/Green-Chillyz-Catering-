@@ -5,8 +5,8 @@ import Image from 'next/image';
 import { SITE } from '@/config/site';
 import { buildWhatsAppUrl } from '@/config/whatsapp';
 
-import cateringCategoryImg1 from '@/assets/Categories/Green Chillyz Catering _ 1.png';
-import cateringCategoryImg2 from '@/assets/Categories/Green Chillyz Catering _ 2.png';
+import cateringCategoryImg1 from '@/assets/Categories/Green Chillyz Catering _ 1.webp';
+import cateringCategoryImg2 from '@/assets/Categories/Green Chillyz Catering _ 2.webp';
 
 export interface ConfirmedService {
   id: string;
@@ -327,7 +327,6 @@ export default function ServicesSection() {
                   fill
                   sizes="(max-width: 640px) 46vw, (max-width: 1024px) 45vw, 28vw"
                   className="object-cover object-center"
-                  priority
                 />
               </div>
 
@@ -339,7 +338,6 @@ export default function ServicesSection() {
                   fill
                   sizes="(max-width: 640px) 46vw, (max-width: 1024px) 45vw, 28vw"
                   className="object-cover object-center"
-                  priority
                 />
               </div>
             </div>

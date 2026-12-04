@@ -4,10 +4,10 @@ import { useEffect, useRef, useState } from 'react';
 import Image, { type StaticImageData } from 'next/image';
 import { usePrefersReducedMotion } from '@/hooks/usePrefersReducedMotion';
 
-import anyScaleImg from '@/assets/Why Choose Us/Any Scale.png';
-import customizedMenuImg from '@/assets/Why Choose Us/Customized Menu.png';
-import cleanSetupImg from '@/assets/Why Choose Us/Clean Setup.png';
-import acrossBhubaneswarImg from '@/assets/Why Choose Us/Across Bhubaneswar.png';
+import anyScaleImg from '@/assets/Why Choose Us/Any Scale.webp';
+import customizedMenuImg from '@/assets/Why Choose Us/Customized Menu.webp';
+import cleanSetupImg from '@/assets/Why Choose Us/Clean Setup.webp';
+import acrossBhubaneswarImg from '@/assets/Why Choose Us/Across Bhubaneswar.webp';
 
 export interface FacilityCardItem {
   id: string;
@@ -214,7 +214,7 @@ export default function FacilitiesSection() {
                       setActiveCardId((prev) => (prev === card.id ? null : card.id));
                     }
                   }}
-                  style={{ containerType: 'size', width: 'clamp(272px, 85vw, 650px)', height: 'clamp(340px, 45vw, 470px)' }}
+                  style={{ width: 'clamp(272px, 85vw, 650px)', height: 'clamp(340px, 45vw, 470px)' }}
                   className="group relative shrink-0 rounded-2xl lg:rounded-3xl overflow-hidden shadow-md bg-sand-200 cursor-pointer focus-visible:outline-2 focus-visible:outline-brand-yellow focus-visible:outline-offset-2 transition-shadow duration-300"
                 >
                   {/* Background Catering Photography at full visual clarity */}

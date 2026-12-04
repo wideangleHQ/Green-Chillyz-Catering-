@@ -68,7 +68,8 @@ async function bootstrap(): Promise<void> {
   app.useGlobalInterceptors(new LoggingInterceptor());
 
   const port = parseInt(process.env.PORT ?? '4000', 10);
-  await app.listen(port);
+  // Bind all IPv4 interfaces so the platform proxy (Railway) can reach the process.
+  await app.listen(port, '0.0.0.0');
 
   console.log(
     `\n🟢 Green Chillyz Catering API running on: http://localhost:${port}/api/v1`,

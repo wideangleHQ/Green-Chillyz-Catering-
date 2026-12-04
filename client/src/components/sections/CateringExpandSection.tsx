@@ -2,12 +2,12 @@
 
 import ScrollExpand from '@/components/common/ScrollExpand';
 import AccordionGallery, { type AccordionGalleryItem } from '@/components/common/AccordionGallery';
-import secondSectionBg from '@/assets/Second Section.png';
+import secondSectionBg from '@/assets/Second Section.webp';
 
-import anyScaleImg from '@/assets/Why Choose Us/Any Scale.png';
-import customizedMenuImg from '@/assets/Why Choose Us/Customized Menu.png';
-import cleanSetupImg from '@/assets/Why Choose Us/Clean Setup.png';
-import acrossBhubaneswarImg from '@/assets/Why Choose Us/Across Bhubaneswar.png';
+import anyScaleImg from '@/assets/Why Choose Us/Any Scale.webp';
+import customizedMenuImg from '@/assets/Why Choose Us/Customized Menu.webp';
+import cleanSetupImg from '@/assets/Why Choose Us/Clean Setup.webp';
+import acrossBhubaneswarImg from '@/assets/Why Choose Us/Across Bhubaneswar.webp';
 
 const accordionItems: AccordionGalleryItem[] = [
   {
